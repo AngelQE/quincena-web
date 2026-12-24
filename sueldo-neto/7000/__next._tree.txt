@@ -1,7 +1,7 @@
-:HL["/quincena-web/_next/static/chunks/2olscqv1b6px9.css","style"]
+:HL["/quincena-web/_next/static/chunks/3h8ent-pdoczp.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"monto","t":"d","k":"7000","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"sueldo-neto","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(web)","h":262240,"c":"$Q2"}]]
-0:{"b":"A98wzLqSPv4mbN_2WGsoL","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"dzLJbUzn5nvljFM16mK65","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

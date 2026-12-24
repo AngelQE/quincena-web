@@ -1,0 +1,7 @@
+:HL["/quincena-web/_next/static/chunks/3h8ent-pdoczp.css","style"]
+:HC["/",""]
+:HL["/quincena-web/_next/static/media/planilla.2y61ks2mma2h7.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"aplicacion","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(web)","h":96,"c":"$Q2"}]]
+0:{"b":"dzLJbUzn5nvljFM16mK65","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
