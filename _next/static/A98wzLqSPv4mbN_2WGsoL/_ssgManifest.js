@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcalculadoras\u002F[slug]","\u002Fguias\u002F[slug]","\u002Fsueldo-neto\u002F[monto]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

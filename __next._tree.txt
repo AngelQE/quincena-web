@@ -1,0 +1,5 @@
+:HL["/quincena-web/_next/static/chunks/2olscqv1b6px9.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"(web)","h":96,"c":"$Q2"}]]
+0:{"b":"A98wzLqSPv4mbN_2WGsoL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

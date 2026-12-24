@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /app
+Disallow: /admin
+Disallow: /api/
+Disallow: /b/
+
+Sitemap: https://angelqe.github.io/quincena-web/sitemap.xml
